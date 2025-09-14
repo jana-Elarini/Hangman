@@ -14,7 +14,7 @@ function updateWord() {
     if (guessedLetters.includes(letter)) {
       display += letter + " ";
     } else {
-      display += "_ ";
+      display += "_  ";
     }
   }
   word.textContent = display.trim();
